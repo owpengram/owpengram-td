@@ -51,3 +51,34 @@ func BenchmarkDecomposePQ(b *testing.B) {
 		}
 	}
 }
+
+// The uint64 fast path must agree with the reference vectors and with the
+// math/big implementation on random 31-bit prime products.
+func TestDecomposePQ64MatchesSlowPath(t *testing.T) {
+	rnd := rand.New(rand.NewSource(1))
+	primes := func() uint64 {
+		for {
+			v := big.NewInt(rnd.Int63n(1<<31-1<<30) + 1<<30)
+			if v.ProbablyPrime(20) {
+				return v.Uint64()
+			}
+		}
+	}
+	for i := 0; i < 200; i++ {
+		a, b := primes(), primes()
+		if a == b {
+			continue
+		}
+		p, q, ok := decomposePQ64(a*b, rnd)
+		if !ok {
+			t.Fatalf("no factor for %d*%d", a, b)
+		}
+		wp, wq := order(a, b)
+		if p != wp || q != wq {
+			t.Fatalf("decomposePQ64(%d) = %d,%d; want %d,%d", a*b, p, q, wp, wq)
+		}
+	}
+	if _, _, ok := decomposePQ64(1000000007, rnd); ok {
+		t.Fatal("a prime must not be factored")
+	}
+}

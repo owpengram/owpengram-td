@@ -22,10 +22,13 @@ import (
 // Looks like this is some kind of integer factorization algorithm implementation
 // which is used as Proof of Work by Telegram Server for some reason.
 //
-// TODO(ernado): Try https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm
+// Pollard-Brent rho for 64-bit pq lives in pq_uint64.go and runs first.
 
 // DecomposePQ decomposes pq into prime factors such that p < q.
 func DecomposePQ(pq *big.Int, randSource io.Reader) (p, q *big.Int, err error) { // nolint:gocognit
+	if p, q := decomposePQFast(pq, randSource); p != nil {
+		return p, q, nil
+	}
 	var (
 		value0  = big.NewInt(0)
 		value1  = big.NewInt(1)
