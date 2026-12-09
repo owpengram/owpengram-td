@@ -12,9 +12,9 @@ import (
 )
 
 func TestLayer232IsExactHistoricalProfile(t *testing.T) {
-	// Layer 233 became canonical; 232 stays an exact historical profile.
-	if tg.Layer != 233 || ProfileCanonical != Profile233 || Profile232 >= ProfileCanonical {
-		t.Fatalf("canonical Layer = tg:%d profile:%d, want 233 with 232 historical", tg.Layer, ProfileCanonical)
+	// Later layers became canonical; 232 stays an exact historical profile.
+	if Profile(tg.Layer) != ProfileCanonical || Profile232 >= ProfileCanonical {
+		t.Fatalf("canonical Layer = tg:%d profile:%d, want 232 historical", tg.Layer, ProfileCanonical)
 	}
 }
 
@@ -243,9 +243,10 @@ func TestLayer232LegacyStarGiftWithdrawalKeepsSRPProof(t *testing.T) {
 		wire := layer232HistoricalWithdrawalWire(password)
 		// The historical constructor exists in exact 225-231 and, through the
 		// canonical Go model that owns the promoted method, in the canonical
-		// profile. Exact 232 has only the tmp_password method (see below).
+		// profile. Exact 232 onwards has only the tmp_password method (see
+		// below).
 		for profile := Profile225; profile <= ProfileCanonical; profile++ {
-			if profile == Profile232 {
+			if profile >= Profile232 && profile < ProfileCanonical {
 				continue
 			}
 			if got := layer232Encode(t, profile, want); !bytes.Equal(got, wire) {

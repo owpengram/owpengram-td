@@ -6,12 +6,12 @@ import (
 	"testing"
 )
 
-func TestTelegramLayers225Through233(t *testing.T) {
+func TestTelegramLayers225Through237(t *testing.T) {
 	universe, err := LoadUniverse("../../_schema/layers/manifest.json")
 	if err != nil {
 		t.Fatal(err)
 	}
-	if got, want := universe.Layers(), []int{225, 226, 227, 228, 229, 230, 231, 232, 233}; !equalInts(got, want) {
+	if got, want := universe.Layers(), []int{225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237}; !equalInts(got, want) {
 		t.Fatalf("layers = %v, want %v", got, want)
 	}
 
@@ -41,9 +41,9 @@ func TestTelegramLayers225Through233(t *testing.T) {
 		}
 	}
 
-	assertKeyCount(t, "signature changes", signature, 62)
-	assertKeyCount(t, "same-ID signature changes", sameWire, 14)
-	assertKeyCount(t, "result-only changes", resultOnly, 4)
+	assertKeyCount(t, "signature changes", signature, 89)
+	assertKeyCount(t, "same-ID signature changes", sameWire, 21)
+	assertKeyCount(t, "result-only changes", resultOnly, 3)
 	assertKeyCount(t, "old-only definitions", oldOnly, 18)
 
 	semanticVariants := make([]string, 0)
@@ -63,7 +63,7 @@ func TestTelegramLayers225Through233(t *testing.T) {
 	if wireConflicts != 0 {
 		t.Fatalf("cross-profile wire conflicts = %d, want 0", wireConflicts)
 	}
-	if got, want := len(semanticVariants), 17; got != want {
+	if got, want := len(semanticVariants), 24; got != want {
 		sort.Strings(semanticVariants)
 		t.Fatalf("same-ID semantic variants = %d, want %d:\n%s", got, want, semanticVariants)
 	}
@@ -78,8 +78,20 @@ func TestTelegramLayers225Through233(t *testing.T) {
 			t.Errorf("same-ID changes missing %s", key)
 		}
 	}
+	// Layer 235 gave channels.joinChannel flags, so it is a full signature
+	// change now rather than a result-only one.
 	for _, key := range []DefinitionKey{
 		{Category: CategoryFunction, QName: "channels.joinChannel"},
+		{Category: CategoryType, QName: "feed.feedMessages"},
+	} {
+		if _, ok := signature[key]; !ok {
+			t.Errorf("signature changes missing %s", key)
+		}
+	}
+	if _, ok := sameWire[DefinitionKey{Category: CategoryType, QName: "authorization"}]; !ok {
+		t.Error("same-ID changes missing authorization (Layer 237 sim_bind_primary)")
+	}
+	for _, key := range []DefinitionKey{
 		{Category: CategoryFunction, QName: "messages.importChatInvite"},
 		{Category: CategoryFunction, QName: "account.toggleWebBrowserSettingsException"},
 		{Category: CategoryFunction, QName: "messages.setBotGuestChatResult"},
@@ -92,13 +104,13 @@ func TestTelegramLayers225Through233(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if got, want := len(diff225.SignatureChanges()), 53; got != want {
+	if got, want := len(diff225.SignatureChanges()), 73; got != want {
 		t.Fatalf("layer 225 signature changes = %d, want %d", got, want)
 	}
-	if got, want := len(diff225.SameWireSignatureChanges()), 12; got != want {
+	if got, want := len(diff225.SameWireSignatureChanges()), 17; got != want {
 		t.Fatalf("layer 225 same-ID changes = %d, want %d", got, want)
 	}
-	if got, want := len(diff225.ResultOnlyChanges()), 3; got != want {
+	if got, want := len(diff225.ResultOnlyChanges()), 2; got != want {
 		t.Fatalf("layer 225 result-only changes = %d, want %d", got, want)
 	}
 }

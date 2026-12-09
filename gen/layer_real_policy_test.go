@@ -56,7 +56,7 @@ func TestRealLayerPolicy(t *testing.T) {
 	if unresolved := resolved.LayerConversionPlan().Report.Unresolved(); len(unresolved) != 0 {
 		t.Fatalf("real policy leaves %d unresolved obligations; first=%+v", len(unresolved), unresolved[0])
 	}
-	if got, want := len(document.Entries), 305; got != want {
+	if got, want := len(document.Entries), 373; got != want {
 		t.Fatalf("reviewed policy entry count = %d, want %d", got, want)
 	}
 	codec, err := resolved.buildLayerCodecModel("tg")
@@ -319,6 +319,15 @@ func realLayerResolution(obligation LayerObligation) (LayerObligationResolution,
 			// Carries pts/pts_count: dropping it would leave a pts gap in a
 			// historical client, so the server must not emit it there.
 			return LayerObligationResolution{Action: LayerResolveReject}, true, nil
+		case "updateBotProfileWidgetQuery":
+			// Layer 235 profile-widget queries carry the same query types as
+			// the Layer 233 message-widget queries, wallet sign requests
+			// included: reject like updateBotWidgetQuery.
+			return LayerObligationResolution{Action: LayerResolveReject}, true, nil
+		case "updateSimBindState":
+			// Layer 237 SIM binding state is account security state (bound,
+			// required, restricted until): never drop it silently.
+			return LayerObligationResolution{Action: LayerResolveReject}, true, nil
 		}
 		return LayerObligationResolution{Action: LayerResolveDrop}, true, nil
 	}
@@ -355,6 +364,12 @@ func realRequiredLayerResolution(obligation LayerObligation) (LayerObligationRes
 		// Layer 233 adds a required sidebar flag. A historical client has no
 		// forum sidebar, so its request turns the forum on or off without one.
 		if obligation.Direction == LayerDirectionProfileToCanonical && obligation.OtherField == "sidebar" {
+			return defaulted()
+		}
+	case "feed.feedMessages", "feed.feedMessagesNotModified":
+		// Layer 237 adds the required feed settings to the feed result. A
+		// 235/236 answer has none; empty settings are what those clients had.
+		if obligation.Direction == LayerDirectionProfileToCanonical && obligation.OtherField == "settings" {
 			return defaulted()
 		}
 	case "inputStorePaymentAuthCode":

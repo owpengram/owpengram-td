@@ -1451,6 +1451,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/required/0bb25c1b23c95e543f689434f9234c1af8a3e66a91f64aa8a7de6b6f3702f97e",
+      "resolution": {
+        "action": "default",
+        "note": "kind=required; layer=235; direction=profile-to-canonical; semantic=type:feed.feedMessages; wire=0xdcf754b9-\u003e0xb5704d14; field=-\u003esettings; type=-\u003eFeedSettings; source_shape=944211e97368391f848f399e2c5cc9faa359c927158063147aeaf199a66057f9; target_shape=742db56327c0d2ae0122ec3270eea5d523386936798990b2f420f354e01f4884"
+      }
+    },
+    {
       "key": "layer-obligation/v1/required/0c6cb2271ca5901d9c9de5b357ecf292420516611ff6b6f86b1f6a0d91c319a8",
       "resolution": {
         "action": "default",
@@ -1561,6 +1568,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/required/b787aa3ca7c7e899964ba00cdc63cc29dbbee7202e76d69bf20bb79256dad9c6",
+      "resolution": {
+        "action": "default",
+        "note": "kind=required; layer=236; direction=profile-to-canonical; semantic=type:feed.feedMessages; wire=0xdcf754b9-\u003e0xb5704d14; field=-\u003esettings; type=-\u003eFeedSettings; source_shape=944211e97368391f848f399e2c5cc9faa359c927158063147aeaf199a66057f9; target_shape=742db56327c0d2ae0122ec3270eea5d523386936798990b2f420f354e01f4884"
+      }
+    },
+    {
       "key": "layer-obligation/v1/required/b978a53816d06b83b98c1b0c2e6ac49344a1e152492c92e9cf7d358a4bac1f30",
       "resolution": {
         "action": "adapter",
@@ -1577,6 +1591,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/required/cc90d9f2f299819ad0c34785e8a79e2099e94a0bc5a1b1e937bdb7889d68836d",
+      "resolution": {
+        "action": "default",
+        "note": "kind=required; layer=236; direction=profile-to-canonical; semantic=type:feed.feedMessagesNotModified; wire=0xdb1a3503-\u003e0xc7a196e2; field=-\u003esettings; type=-\u003eFeedSettings; source_shape=1a9ced3d655cfce62df94672eb277a1477480fa24271a8c6d9e0b679042a06d8; target_shape=e86f7aa4581ba5c93d3a649878f675c49d15547330f69788c6d5907b1bc10f49"
+      }
+    },
+    {
       "key": "layer-obligation/v1/required/cd9125a49bb4740f5108e644ca0a2323925d40a81a9df4f50e3bafc49ba167d7",
       "resolution": {
         "action": "reject",
@@ -1588,6 +1609,13 @@
       "resolution": {
         "action": "default",
         "note": "kind=required; layer=225; direction=canonical-to-profile; semantic=type:pageListOrderedItemText; wire=0x15031189-\u003e0x5e068047; field=num-\u003enum; type=string-\u003estring; source_shape=798a5fc5cae9cbfb8334adb83b556c5a840a131b53795215facc76533800a8b4; target_shape=e6526f006ba37a5c0c3214bdd71b48f28b5abf935fd47af1455785075acfd4d8"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/required/e4bba8a9def02d691859ca07b3c0fc293dbdeff5d137ceff5450f1a3751e525c",
+      "resolution": {
+        "action": "default",
+        "note": "kind=required; layer=235; direction=profile-to-canonical; semantic=type:feed.feedMessagesNotModified; wire=0xdb1a3503-\u003e0xc7a196e2; field=-\u003esettings; type=-\u003eFeedSettings; source_shape=1a9ced3d655cfce62df94672eb277a1477480fa24271a8c6d9e0b679042a06d8; target_shape=e86f7aa4581ba5c93d3a649878f675c49d15547330f69788c6d5907b1bc10f49"
       }
     },
     {
@@ -1636,14 +1664,6 @@
       }
     },
     {
-      "key": "layer-obligation/v1/result/6ea397a7aa78860e5fffe84cacf21d07f0375d7e91499016c90efc9dc5399355",
-      "resolution": {
-        "action": "adapter",
-        "hook": "layerAdaptChatInviteJoinResultToUpdates",
-        "note": "kind=result; layer=225; direction=canonical-to-profile; semantic=function:channels.joinChannel; wire=0x7f6a1e22-\u003e0x24b524c5; type=messages.ChatInviteJoinResult-\u003eUpdates; source_shape=da13079be0600bffd99e630167c45a4965e3d3b7d4594f98cc3cb68ca0c35b11; target_shape=4e68800d9cc703ce07c32f77f421819c7f582efe850b9e8f1b300848459da5fa"
-      }
-    },
-    {
       "key": "layer-obligation/v1/result/7b9fcabae0b44c1da9c74dc56042b7e5cbae95e9e28c68d98b44c1e62d0e95d7",
       "resolution": {
         "action": "adapter",
@@ -1666,11 +1686,19 @@
       }
     },
     {
-      "key": "layer-obligation/v1/result/cf0cb7ff241319a5846e82487ae3e553b1705422ddab67f3d15436b86ac52bb0",
+      "key": "layer-obligation/v1/result/b9de7a6d9031640a1ba62fa9a781748c6c73c455501435a67260ab7af418b24a",
       "resolution": {
         "action": "adapter",
         "hook": "layerAdaptUpdatesToChatInviteJoinResult",
-        "note": "kind=result; layer=225; direction=profile-to-canonical; semantic=function:channels.joinChannel; wire=0x24b524c5-\u003e0x7f6a1e22; type=Updates-\u003emessages.ChatInviteJoinResult; source_shape=4e68800d9cc703ce07c32f77f421819c7f582efe850b9e8f1b300848459da5fa; target_shape=da13079be0600bffd99e630167c45a4965e3d3b7d4594f98cc3cb68ca0c35b11"
+        "note": "kind=result; layer=225; direction=profile-to-canonical; semantic=function:channels.joinChannel; wire=0x24b524c5-\u003e0x416cb50c; type=Updates-\u003emessages.ChatInviteJoinResult; source_shape=4e68800d9cc703ce07c32f77f421819c7f582efe850b9e8f1b300848459da5fa; target_shape=9e504a0bf518ac0c9963ebd8f32e5fd507a85879b0b69ff234637c05dc93f8fa"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/result/be01690eef8517919cb004b045228f19a87534e2541061f3811033a8f6d5e76c",
+      "resolution": {
+        "action": "adapter",
+        "hook": "layerAdaptChatInviteJoinResultToUpdates",
+        "note": "kind=result; layer=225; direction=canonical-to-profile; semantic=function:channels.joinChannel; wire=0x416cb50c-\u003e0x24b524c5; type=messages.ChatInviteJoinResult-\u003eUpdates; source_shape=9e504a0bf518ac0c9963ebd8f32e5fd507a85879b0b69ff234637c05dc93f8fa; target_shape=4e68800d9cc703ce07c32f77f421819c7f582efe850b9e8f1b300848459da5fa"
       }
     },
     {
@@ -1689,6 +1717,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/01285ab4f9897e8e08e71865251a8a911972ce8916668cf321989c94fd7b6a43",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/016da11dd2d76c31ec54d0d2168438ebb914c232f8b7ad35cc58f2d962c08e0e",
       "resolution": {
         "action": "reject",
@@ -1703,6 +1738,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/02e67ad573bd59768e7b0772d6e89b8fce8d5be6c15d565352e5e090419338b3",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/03b9a983e0cf4139a8d67e016e2bedb811169279d51f6e6cc5980fbcb9b13686",
       "resolution": {
         "action": "drop",
@@ -1710,10 +1752,59 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/05fe830bee8b851ae167989d1aa79ebed49f634d4e744e4edddcdafe1c9e6e18",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/063dfff73eaf5c7b487ddd1585344244e6a295f2ecf8641dd91602d4a329e7fb",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=234; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/069870d4b794a81beb72208806ee437543ba81b230e7b5b03171c3b44e75f1e4",
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateEditForumTopic; wire=0x2366665c-\u003e0x00000000; type=Update-\u003e; source_shape=5b0c4662e3b657f543027133490024d7370de8e2e6033111f6250d172ccddaae; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/075fe313e0bcdf67bc532656524aaad767e2fe3802712d8a33033f9c0b01be6a",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/092b2b27e0cc6e8612c045bf936d531713d675409059ed2a99d52c4e1a578c7a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/09c4605b0281b58864b63e24e92a36b758a520cce092936b2f4d0b7f9efe02dc",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=233; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/0b5294a0eb8b8a079fe3a1a523aca1b8615d5574b2159e0461769ec19df32907",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/0b963cfb4e9be5671c7bfd8b91d924415dcb1f9d0725c29e9ad482fb3a11eb9a",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -1759,6 +1850,41 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/1a26503442ec27df9dc3b048167248a74a88b646a16ada85f034ad3f82605422",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=233; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/1a971103292ff5ec1962faf3732c44200f7d8bdf5cc3b5f1cf579bc66336ccc3",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/1bbbeb04923a6dbfc45b1c53d32e4f5d74f9ee38d4697ee31cb380af0821452a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/1c3a6649ab004a49a00ddcd921972dbc6fc60e8bfd5ce6ac3fa07bd10e60b86f",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/1cd9fb85b628f724cad1d0903c063abb4465f7a5c13cf1b0a3dd911ae1ad3b83",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=234; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/1f922f0b057c7e9078a78c6fe374e692c4001d6fa01235eb9c11211cc5ecdc78",
       "resolution": {
         "action": "drop",
@@ -1801,10 +1927,24 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/2aa2f7316d5c1387d29ee9e65e725bbb2076e346d1d148eaac795076f72371d4",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/2b067897e88038f0586559918c7b5dc4034bfb8d0926d8a3d7c122129470e184",
       "resolution": {
         "action": "reject",
         "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateWalletGaslessInfo; wire=0xa8ae1cac-\u003e0x00000000; type=Update-\u003e; source_shape=2f0b753be6cdef26da88f6898ee8a7b6e520a8e5efd9eb093fcd09c9460a68e6; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/2f81ca713587cee60720fbcd1f3f2d230d29abe2fc58f5d8b90d546e8ef72bfa",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -1836,6 +1976,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/3789e8e1b3ce9c3dfe3b6ceae12b7c546d73a4829227a1d2516cac3f9f82ac1c",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=234; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/3851e40f74fb153c9d8274684d378096e5dbbd3e0f46a999c312bc1d8d24710c",
       "resolution": {
         "action": "reject",
@@ -1847,6 +1994,27 @@
       "resolution": {
         "action": "reject",
         "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateBotWidgetCopyQuery; wire=0xfa89bef7-\u003e0x00000000; type=Update-\u003e; source_shape=82f4af1d3c89b6334b3dfb093e5a3f2c7a6db4f404476e6528ac2bb5a448e615; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/39fb49e727ae64cf11ca5f0370828da969ee9a48303da43fc4843e18679c1dcc",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/3a2fa5a7041df643910274eb641eb36fc9d4681c6c84c2729a34b30ade6fea4d",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/3a63248710f464bfbc7ad75093d43591679a891a21389c3706da254931dbebb2",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=233; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -1864,6 +2032,27 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/3c93ffc432f74ccc0d3742c848fb6294a994b52ab169c730b9e60c7fa117eeba",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=235; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/3e7b8c33d0bcfbc7efa051e18c52116c2590d2a156e199e14bc3248ddfe19aed",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=234; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/4512f88cd61a8956fcd1f4ea27f428ef698fb5442f75f1590e66369b81d34c1b",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/45d8c2da5060e286c1e2c1894ce3a71ff78e22e6a046034f42dbec285014785c",
       "resolution": {
         "action": "reject",
@@ -1875,6 +2064,34 @@
       "resolution": {
         "action": "reject",
         "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateWalletState; wire=0x6ac3f2aa-\u003e0x00000000; type=Update-\u003e; source_shape=f85d4d1a35892e97133551f55923cc2d5f71ae9ee1c608019adbbbf33612a7a3; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/4645fadf152ec51171bb8221d0ee863cdaf308d2032119eacb9217bbf30851b6",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/4a2238b7f58b78453ed78d6ef431208c73a61d5697fde09a95e29f5173c9a67a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/4b6de6986d015b5224a5adc8b675ca66fe50e0577a65f53f75088cc7c8cb12a0",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/4c6635558c2fd7bb59db470c059c03cb2a857f26cf9e5a7e2bae17e37badc26b",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -1927,6 +2144,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/54cd333505a3a9d2f03830998a97ebdddd675b539468a7d2a3dfa7bb725b2a69",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/554d34092084984a1ab48fa670eefd8d35b7a65ac71ba7862fed88ae3d234da6",
       "resolution": {
         "action": "drop",
@@ -1945,6 +2169,13 @@
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateEditForumTopic; wire=0x2366665c-\u003e0x00000000; type=Update-\u003e; source_shape=5b0c4662e3b657f543027133490024d7370de8e2e6033111f6250d172ccddaae; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/5a64a0c818df8ed4d577ba37e7c934ef9c7d418c441f9240d4afbe270cf21e70",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2004,6 +2235,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/70c6cd64742355290a076342de4529c186d1711a8037dbbb484883ac3ed386d7",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/738cd447d688d03c445293ee45b971905cc0436da2b89a47331681ba3e1cdcbd",
       "resolution": {
         "action": "reject",
@@ -2018,10 +2256,38 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/79511ce62a75c6903be2ca443c756997d1bf3405553bf6f97064f3a227c742e4",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/7b3d98b44af9af6ccc2f79990ca1b2c4a83e0bfe372cd41a2b0aa6d308d658e5",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=233; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/7cd11d218521f42f332f84441c80fcd998079bb80d89e30ffbe15bfd2e8b29fa",
       "resolution": {
         "action": "reject",
         "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateMessageWidgetData; wire=0xbbb078dd-\u003e0x00000000; type=Update-\u003e; source_shape=e33e1a820e04b96fdc8c1eba8ecf5562e4c6fea26fd329f043e6e927c3bb827c; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/7e1e7c14032189176ccfadbc974eff58aee81d6d79d4c1a3a4deec0b8d4c07f2",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=236; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/80bf011a8adc96cc541eecdd597c9cb8e3bf581f485339f87a182ec21ff17547",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2032,10 +2298,38 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/8459f2ee4e2c720fd406207c785bcedb20d7f71d983cee82cc6f2de4b6b6236b",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=234; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/85b740a93ab396c0b7c2f10b1f517b6cb2fed4ceae9c6de95d1f412c711cf49f",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/866e157254d3220f8ee04dab871aa2f2b824cccaa6e999ab59b8346f9b923f7d",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/86b854a43c9f4fe067f8f3ef96fdf8c9fd08777c5d73b5e97cbca69c66d0d001",
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateWebBrowserSettings; wire=0xc39a2ade-\u003e0x00000000; type=Update-\u003e; source_shape=85caa3586e6836d530f7b2ceaa7415f4daa058e36aacd3d8eae9494b41864a9c; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/875d034351abb1d66849ed5ce4d9cd9eaf47be439134bd2fee62dc096ea6241d",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=235; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2053,10 +2347,31 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/89713d17b11aef0deedc8dca30def408629bc859204a9ea1fa825a808752683b",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/89f78ae371c4f50d72e61301d43c636f6ce1f6afc5d7df6a871fdc6c4b8ef42c",
       "resolution": {
         "action": "reject",
         "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateMessageWidgetData; wire=0xbbb078dd-\u003e0x00000000; type=Update-\u003e; source_shape=e33e1a820e04b96fdc8c1eba8ecf5562e4c6fea26fd329f043e6e927c3bb827c; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/8b2b88a9aec235e0674fc97648efef1dc30ff6086dd736258d629bd8ffddbd04",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/8cdeccd11d4f40b17025aca862031cec43b7e77d52c710c1c08156aa5c4c4992",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2078,6 +2393,41 @@
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateEphemeralBotCallbackQuery; wire=0x7c1079d6-\u003e0x00000000; type=Update-\u003e; source_shape=e6ef279060da9ffeeb97aee57ce2a6c8a031fb757703d6b0aa55f72f002ce3bb; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/9436fc389c2751b5a9464b4f20590b50e2dc0aca370ec61e8de1c6cf7c2c957b",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/97f99d3ab5fb72f05cd0fb8a34454626f239ac775331d5a4eb40bef1aee65a2a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=233; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/991928514b84b6a1c6f6d2dcc190aec6b426451796b49c897ec767b021a67295",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/9c115e7f31035ae421e121ae4d176235f55c2dddeda6c715c5e77930b2de2ab2",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/9e074c9dde14705a5e55e04a363510d6d2731fbd7d550da3d8922861ae6a9b7a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2130,6 +2480,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/b5e5db81544b1339cfecad872acf2b9ef7ba216bcef3e201089c2ea9720ad10c",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/b83328525d3cc2a1f0504ee624123b8a5e3b2a161d9aa6f8cabcd0eba8f5bbf4",
       "resolution": {
         "action": "reject",
@@ -2144,10 +2501,31 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/b9f396bd27e47174dde3ae5956024bb32060438106e2a0808f3824efe7de2222",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/bb4b8c4349d3d3b08db5e948416c169665a7e5d4d7eccbbc1d15eb372b57cccc",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/bc2845ff69eadae4e86497cd74d79fa25d6fd8dd2e873e0082fbdf8e4801d89b",
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateDeleteEphemeralMessages; wire=0x56dbfcf8-\u003e0x00000000; type=Update-\u003e; source_shape=73d0e0c1bd2550bff811fee67243e7624522d81f12ca67e1469cf8cac0cd182e; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/c0964d7cebc2655cabb9d0a27cc96806af13e30b94ac61e865be7d5cc2289a5a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetData; wire=0xe8c61aa8-\u003e0x00000000; type=Update-\u003e; source_shape=caf984b31deb758aa52b36c4a33889b379baf2ececd183c937b58e8b6ec14f84; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2193,6 +2571,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/c66fb7a0740f0e3115a056a9b2a2119b021520b40d33c81c35383a6ad2af134d",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/c76e03e632fb56b61e0267006ff88e1a1cdb900c70884fa7448ac4ecd9ca856d",
       "resolution": {
         "action": "drop",
@@ -2207,6 +2592,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/c96093eac97a953178a1329d1ef9b0ff2b9e7d9b493fad6f99848f3f62ff8c87",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=236; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/cf723d07b323d543e90ff5d038a1df5ec940b40414aaf43444bafb5ab8aae89e",
       "resolution": {
         "action": "drop",
@@ -2218,6 +2610,13 @@
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=227; direction=canonical-to-profile; semantic=type:updateBotStarsSubscription; wire=0x6c0d8e23-\u003e0x00000000; type=Update-\u003e; source_shape=39ca7dd39714a785025057f9edb30debfaeb6bc68d4e287bde2151f1e6a1684a; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/d010fa5beb00f707a6bbc1daa10b65f616b6b12c84cb5d11b5aaa0db72792a81",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2242,10 +2641,31 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/d8827e8825f8e7dcb12f40e44b4093eed8302e854c7ad1d26685865db9bbc374",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=226; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/d8ce71cd15ac3d4d7dc4f6ea86c3c536a5b2602cf24bfb4cec2256554dbce3f0",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/d95417857b0e7716838853cf9ea21509fe1ea2435b7ec6e9f647f0e603a8bbea",
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateEditEphemeralMessage; wire=0x4bbb8f01-\u003e0x00000000; type=Update-\u003e; source_shape=4e57255a3465abc2665cf75c44ab703bef2e78ff555c288a18479afa9a57a990; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/dc4f8ef7f57afd244ec62b821f593a33f9ec42e4e0b9401f23aaa567e4e41c22",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2256,6 +2676,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/dce4df3b9f4e0e8fe4fedb407299cc7751d343fea45808be503e12836116af32",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=229; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/ddf0821e8994ac687d6f67343ef063f7706c45976e797acddeb9a64f8374f2f5",
       "resolution": {
         "action": "reject",
@@ -2263,10 +2690,31 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/e2ecc84560bee6ca2ebe623c5d066bc2fc66e19143f467a62eb9778c9cf5dc86",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=233; direction=canonical-to-profile; semantic=type:updateReadFeed; wire=0x74585fb1-\u003e0x00000000; type=Update-\u003e; source_shape=24a0b43d85c922f5bd1772710bdb33f2b2c18fa68e7a19d52ca14e763cb54fec; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/e59e5aca70980db274767a4b94032a0002458cd2b900cb5b38e885a2143c2f2f",
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=225; direction=canonical-to-profile; semantic=type:updateDeleteEphemeralMessages; wire=0x56dbfcf8-\u003e0x00000000; type=Update-\u003e; source_shape=73d0e0c1bd2550bff811fee67243e7624522d81f12ca67e1469cf8cac0cd182e; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/eca58de838c9d4790e33d873d81a6760eaf60a11f1056c058dc485f0226fab0e",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/ecaa79d5c82785c21eb49cfb1e37be3d6d832bb222f1c7255b6e57b316a3f0e5",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=232; direction=canonical-to-profile; semantic=type:updateForYouSettings; wire=0xb61725ae-\u003e0x00000000; type=Update-\u003e; source_shape=13a46d7bb7f142585bd76ad4528d86001a83493e743566047ddaa968c69ad529; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2305,6 +2753,13 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/f4c027b9e37dace5620ded801c1fdf1105ed2cb34d83cbd2934c70037374234a",
+      "resolution": {
+        "action": "drop",
+        "note": "kind=update-projection; layer=231; direction=canonical-to-profile; semantic=type:updateBotProfileWidget; wire=0x8ecbfbed-\u003e0x00000000; type=Update-\u003e; source_shape=7e39c8d614403c2e64237adda8b465ce310c69430850de765562e449f9846c85; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/f620615c202e7123e5ae5e821f9e7bf54bc924f2460a5994d294409b8f54e2e8",
       "resolution": {
         "action": "drop",
@@ -2312,10 +2767,24 @@
       }
     },
     {
+      "key": "layer-obligation/v1/update-projection/f790ff8f33252076b1f7dec135ada915a648bdf5d3de0c6ed27114b4cafd43a6",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
       "key": "layer-obligation/v1/update-projection/faa6a4b768c1c73b3b9ad5b6376dbf119ea1e184d5421ed64789ee497f899366",
       "resolution": {
         "action": "drop",
         "note": "kind=update-projection; layer=228; direction=canonical-to-profile; semantic=type:updateEphemeralBotCallbackQuery; wire=0x7c1079d6-\u003e0x00000000; type=Update-\u003e; source_shape=e6ef279060da9ffeeb97aee57ce2a6c8a031fb757703d6b0aa55f72f002ce3bb; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/fac86a161119c02a893a5523276882afa1a620b6831a9e0d0734818aa54a8360",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=234; direction=canonical-to-profile; semantic=type:updateSimBindState; wire=0xc5adbac5-\u003e0x00000000; type=Update-\u003e; source_shape=8d8de5870ea44cd9926ee2ed69d158402aad178edf6a821c97f739a4ab2291df; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     },
     {
@@ -2330,6 +2799,13 @@
       "resolution": {
         "action": "reject",
         "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateInlineBotWidgetQuery; wire=0xa5f07e08-\u003e0x00000000; type=Update-\u003e; source_shape=8463bc5b2a506ce683a4f61c86df5b7b6e9ae10ed68744ff792ce3d07dcaa2fc; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "layer-obligation/v1/update-projection/fdf204d4c31f3bf5e2ca20823172d733761b1808f0e2af86a7674eb8a13f36f3",
+      "resolution": {
+        "action": "reject",
+        "note": "kind=update-projection; layer=230; direction=canonical-to-profile; semantic=type:updateBotProfileWidgetQuery; wire=0xa9e0f526-\u003e0x00000000; type=Update-\u003e; source_shape=6bad1cf8440aba1453fe1fedee264a660f6520b7fdf726a8032cf35ffac32227; target_shape=0000000000000000000000000000000000000000000000000000000000000000"
       }
     }
   ]

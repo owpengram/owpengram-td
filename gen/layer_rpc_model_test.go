@@ -300,7 +300,8 @@ func TestLayerRPCModelTelegram225Through229(t *testing.T) {
 
 	joinKey := semantic.SemanticKey{Category: semantic.CategoryFunction, QName: "channels.joinChannel"}
 	join := model.method(joinKey)
-	if join == nil || !join.Handler || join.Canonical == nil || len(join.WireIDs) != 2 {
+	// #24b524c5 (225), #7f6a1e22 (226-234), #416cb50c with for_news (235+).
+	if join == nil || !join.Handler || join.Canonical == nil || len(join.WireIDs) != 3 {
 		t.Fatalf("channels.joinChannel plan = %+v", join)
 	}
 	for _, layer := range set.Layers() {

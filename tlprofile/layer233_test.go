@@ -9,8 +9,9 @@ import (
 )
 
 func TestLayer233CanonicalProfile(t *testing.T) {
-	if tg.Layer != 233 || ProfileCanonical != Profile233 {
-		t.Fatalf("canonical Layer = tg:%d profile:%d, want 233", tg.Layer, ProfileCanonical)
+	// Later layers became canonical; 233 stays an exact historical profile.
+	if Profile(tg.Layer) != ProfileCanonical || Profile233 >= ProfileCanonical {
+		t.Fatalf("canonical Layer = tg:%d profile:%d, want 233 historical", tg.Layer, ProfileCanonical)
 	}
 	if tg.ChannelsToggleForumRequestTypeID != 0xa2952b54 {
 		t.Fatalf("channels.toggleForum wire ID = %#x, want 0xa2952b54", tg.ChannelsToggleForumRequestTypeID)
@@ -25,7 +26,7 @@ func TestLayer233HistoricalToggleForumDefaultsSidebar(t *testing.T) {
 	wire.PutID(tg.BoolTrueTypeID)
 	wire.PutID(tg.BoolTrueTypeID)
 
-	for profile := Profile225; profile < ProfileCanonical; profile++ {
+	for profile := Profile225; profile < Profile233; profile++ {
 		in := &bin.Buffer{Buf: append([]byte(nil), wire.Buf...)}
 		got, err := DecodeObject(profile, in, Limits{})
 		if err != nil {
@@ -49,17 +50,19 @@ func TestLayer233SidebarFlagsDropForHistoricalProfiles(t *testing.T) {
 		{"user", &tg.User{ID: 1, Bot: true, BotForumSidebar: true}, &tg.User{ID: 1, Bot: true}},
 		{"channel", &tg.Channel{ID: 1, Title: "c", Photo: &tg.ChatPhotoEmpty{}, ForumSidebar: true}, &tg.Channel{ID: 1, Title: "c", Photo: &tg.ChatPhotoEmpty{}}},
 	} {
-		for profile := Profile225; profile < ProfileCanonical; profile++ {
+		for profile := Profile225; profile < Profile233; profile++ {
 			with := layer232Encode(t, profile, pair.with)
 			bare := layer232Encode(t, profile, pair.bare)
 			if !bytes.Equal(with, bare) {
 				t.Fatalf("%d %s keeps the Layer 233 sidebar flag", profile, pair.name)
 			}
 		}
-		with := layer232Encode(t, ProfileCanonical, pair.with)
-		bare := layer232Encode(t, ProfileCanonical, pair.bare)
-		if bytes.Equal(with, bare) {
-			t.Fatalf("canonical %s lost the sidebar flag", pair.name)
+		for profile := Profile233; profile <= ProfileCanonical; profile++ {
+			with := layer232Encode(t, profile, pair.with)
+			bare := layer232Encode(t, profile, pair.bare)
+			if bytes.Equal(with, bare) {
+				t.Fatalf("%d %s lost the sidebar flag", profile, pair.name)
+			}
 		}
 	}
 }

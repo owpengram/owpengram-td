@@ -317,7 +317,7 @@ func TestSparseWrapperRejectsOversizedFullWireBeforeParsing(t *testing.T) {
 func TestSparseUnprofiledAdmission(t *testing.T) {
 	t.Run("invariant terminal", func(t *testing.T) {
 		var body bin.Buffer
-		body.PutID(tg.HelpGetConfigRequestTypeID)
+		body.PutID(tg.HelpGetNearestDCRequestTypeID)
 		admitted, err := NewDispatcher().AdmitUnprofiled(&body, Limits{})
 		if err != nil {
 			t.Fatal(err)
@@ -333,7 +333,7 @@ func TestSparseUnprofiledAdmission(t *testing.T) {
 		}
 
 		var exact bin.Buffer
-		exact.PutID(tg.HelpGetConfigRequestTypeID)
+		exact.PutID(tg.HelpGetNearestDCRequestTypeID)
 		profiled, err := NewDispatcher().Admit(Profile225, &exact, Limits{})
 		if err != nil {
 			t.Fatal(err)

@@ -69,7 +69,8 @@ func TestSparseRouteRetagsWithoutHistoricalStruct(t *testing.T) {
 	request := &tg.ChannelsJoinChannelRequest{Channel: &tg.InputChannelEmpty{}}
 	var wire bin.Buffer
 	wire.PutID(0x24b524c5) // exact Layer 225 channels.joinChannel
-	if err := request.EncodeBare(&wire); err != nil {
+	// The Layer 225 body is just the channel; the canonical request has flags.
+	if err := request.Channel.Encode(&wire); err != nil {
 		t.Fatal(err)
 	}
 	decoded, err := DecodeObject(Profile225, &wire, Limits{})

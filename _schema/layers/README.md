@@ -166,6 +166,20 @@ Adding a schema-identical next profile therefore only extends generated profile
 metadata and switch cases. A genuinely changed schema stops at generation time
 until its semantic policy and typed hook are supplied.
 
+### Layers 233–237 review records
+
+Canonical Layer 237 comes from official Telegram Desktop `v7.5.2` (stable);
+exact profiles 225–236 remain available. Each Layer has its own review:
+[233](LAYER233_REVIEW.md) (forum sidebar, message widgets),
+[234](LAYER234_REVIEW.md) (topics in dialogs and differences, onchain gifts,
+no new policy entry), [235](LAYER235_REVIEW.md) (news feed, bot profile
+widgets, `channels.joinChannel` flags), [236](LAYER236_REVIEW.md) (wallet
+staking, no new policy entry) and [237](LAYER237_REVIEW.md) (SIM binding, feed
+settings, locked budgets for the whole 234–237 import). Updates that can carry
+wallet or account security state (`updateBotProfileWidgetQuery`,
+`updateSimBindState`) are rejected for profiles that cannot represent them;
+feed and widget display updates are dropped. The policy has 373 entries.
+
 ### Layer 232 review record
 
 Canonical Layer 232 comes from official Telegram Desktop
